@@ -21,7 +21,7 @@ A proper record of what is eaten: energy, protein, carbs, fat, fibre per item, p
 2. **Where the amount comes from, best first:** weighed on the scale; a package label (weight, count); an institutional/cafeteria tray slip (prints volumes); a count of standard pieces (2 eggs); an estimate from the photo. Record which one it was on every row.
 3. **Where the nutrient numbers come from, best first:** the personal food list; a label; a recipe of the home dish; a food database for plain ingredients; an estimate. Record which one on every row. Every project that does this well tags the source.
 4. **A personal food list is the core.** Foods eaten often get numbers per 100 g, checked once. With a repetitive diet, 30–50 entries should cover most of the intake within weeks, and estimating shrinks to the odd meal out.
-5. **Home dishes need recipes.** Borscht, kotlety, pelmeni, syrniki, vinegret, anything fried: the databases have none of them as cooked, and a generic entry is someone else's recipe, which can differ by a factor of two with the meat, the oil and the sour cream. Weigh the raw ingredients once and the finished pot once; that gives per 100 g of the user's version. After that a serving is one weighing.
+5. **Home dishes need recipes.** Regional, ethnic, or family home-cooked dishes (soups, stews, dumplings, patties, curries, dressed salads, anything fried): standard US/national databases rarely have them as cooked, and a generic entry is someone else's recipe, which can differ by a factor of two with the meat, the oil and the dairy/sauces. Weigh the raw ingredients once and the finished pot once; that gives per 100 g of the user's version. After that a serving is one weighing.
 6. **Code does the arithmetic.** Scaling per-100 g values and summing the day is for the CLI, not for the model's head. By-hand LLM arithmetic routinely produces wrong totals.
 7. **Store the computed numbers on each row** at the time of logging. Later edits to the food list must not rewrite past days.
 8. **Log what was eaten, not what was served or planned.** A photo before the meal is a request for advice; the entry comes after.
@@ -31,7 +31,7 @@ A proper record of what is eaten: energy, protein, carbs, fat, fibre per item, p
 12. **No invented medical targets.** Where no target is configured (e.g. carbs per meal/day without clinician guidance), record and show the values without setting an arbitrary limit.
 13. **Days with no entries are missing, not zero.** Averages use logged days only.
 14. **Tracking is not restriction.** Strict restriction and binges feed each other. The record is for knowing, and a binge gets logged like any other meal.
-15. **Names in multiple languages.** Dictation may say "гречка" or "buckwheat"; one food, one stored name, with alternative names/aliases attached.
+15. **Names in multiple languages.** Dictation may mix languages or scripts for the same staple (a local/ethnic name alongside its English equivalent); one food, one stored name, with alternative names/aliases attached.
 
 ## Open questions
 
@@ -54,10 +54,10 @@ A proper record of what is eaten: energy, protein, carbs, fat, fibre per item, p
   - Food list: `https://food-nutrition.canada.ca/api/canadian-nutrient-file/food/?lang=en&type=json`
   - Nutrients of one food: `https://food-nutrition.canada.ca/api/canadian-nutrient-file/nutrientamount/?lang=en&type=json&id=FOOD_CODE`
   - Nutrient ids seen: 208 energy (kcal), 203 protein, 204 fat, 205 carbohydrate, 291 fibre, 269 sugars.
-  - Has kefir, roasted buckwheat groats (dry and cooked), plain meats, grains, dairy. Example: code 842, chicken breast, meat only, roasted: 165 kcal, 31.0 g protein, 3.6 g fat per 100 g.
+  - Covers plain meats, grains, dairy, and several regional staples. Example: code 842, chicken breast, meat only, roasted: 165 kcal, 31.0 g protein, 3.6 g fat per 100 g.
 - **USDA FoodData Central.** Larger, US-centred, needs a free API key (the public `DEMO_KEY` answered a test search). Fallback for what the Canadian file lacks. [https://fdc.nal.usda.gov/](https://fdc.nal.usda.gov/)
 - **Open Food Facts.** Crowd-sourced packaged products by barcode; quality varies by product. Useful for a barcode photo; a photo of the label itself is as good. [https://world.openfoodfacts.org/](https://world.openfoodfacts.org/)
-- **Eastern European / Russian dishes:** none of the three has them as cooked dishes. Recipes cover this (thought 5).
+- **Ethnic and regional cooked dishes:** none of the three covers most non-US cuisines as cooked dishes. Recipes cover this (thought 5).
 
 ## How accurate photo estimates are
 

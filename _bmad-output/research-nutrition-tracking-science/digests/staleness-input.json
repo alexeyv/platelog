@@ -1,0 +1,154 @@
+{
+  "claims": [
+    {
+      "ref": "[1]",
+      "claim": "ADA Standards of Care 2026 does not endorse commercial net carbs, flags delayed glycemic rise f",
+      "class": "clinical-guideline",
+      "pub_date": "2026-01"
+    },
+    {
+      "ref": "[2]",
+      "claim": "Diabetes Canada defines available/net carbs as Total Carbohydrate minus Fibre (diverging from A",
+      "class": "clinical-guideline",
+      "pub_date": "2018-04"
+    },
+    {
+      "ref": "[3]",
+      "claim": "Total dietary fibre (25-29 g/d in general pop; 35 g/d in diabetes [4]) shows 15-30% lower morta",
+      "class": "empirical-clinical",
+      "pub_date": "2019-02"
+    },
+    {
+      "ref": "[6]",
+      "claim": "High free/added sugar intake links to 45 harmful outcomes across 73 meta-analyses; WHO [7] and ",
+      "class": "empirical-clinical",
+      "pub_date": "2023-04"
+    },
+    {
+      "ref": "[8]",
+      "claim": "Reducing saturated fat cuts combined CVD events by 17% (RR 0.83, 12 RCTs, n=53,758; corroborate",
+      "class": "empirical-clinical",
+      "pub_date": "2020-08"
+    },
+    {
+      "ref": "[11]",
+      "claim": "Higher 24h urinary Na (+18%/1000mg), lower K (-18%/1000mg), and higher Na:K ratio (Q4 vs Q1 HR ",
+      "class": "empirical-clinical",
+      "pub_date": "2022-01"
+    },
+    {
+      "ref": "[13]",
+      "claim": "Alcohol (7 kcal/g) adds uncompensated energy and impairs hepatic gluconeogenesis causing delaye",
+      "class": "empirical-clinical",
+      "pub_date": "2010-04"
+    },
+    {
+      "ref": "[15]",
+      "claim": "Late isocaloric eating increases hunger, lowers waketime energy expenditure, and shifts adipose",
+      "class": "empirical-clinical",
+      "pub_date": "2022-10"
+    },
+    {
+      "ref": "[16]",
+      "claim": "Vegetable/protein-first meal sequencing lowers 30-60 min glucose spikes (-1.21/-0.52 mmol/L), b",
+      "class": "empirical-clinical",
+      "pub_date": "2026-11"
+    },
+    {
+      "ref": "[18]",
+      "claim": "Total daily protein intake dominates over per-meal protein distribution; 100g bolus yields >12h",
+      "class": "empirical-clinical",
+      "pub_date": "2020-05"
+    },
+    {
+      "ref": "[21]",
+      "claim": "Health Canada CNF API (152 nutrients) has zero fields for Added Sugars or Soluble/Insoluble Fib",
+      "class": "database-coverage",
+      "pub_date": "2026-12"
+    },
+    {
+      "ref": "[27]",
+      "claim": "4*P+4*C+9*F routinely disagrees with stated kcal due to Specific Atwater factors [26], FDA's 5 ",
+      "class": "food-composition-math",
+      "pub_date": "2003-01"
+    },
+    {
+      "ref": "[29]",
+      "claim": "Both FDA 21 CFR 101.9(g) [24] and CFIA Compliance Test permit up to +20% analytical excess over",
+      "class": "regulatory-tolerance",
+      "pub_date": "2026-01"
+    },
+    {
+      "ref": "[37]",
+      "claim": "Cooking and draining fatty ground beef removes 31-35% of total and saturated fat (and rinsing r",
+      "class": "empirical-cooking-physics",
+      "pub_date": "1994-10"
+    },
+    {
+      "ref": "[39]",
+      "claim": "Domestic pan/deep-frying adds 6.1-12.8% oil uptake in potatoes and 20-32% dry-basis oil in batt",
+      "class": "empirical-cooking-physics",
+      "pub_date": "2002-07"
+    },
+    {
+      "ref": "[41]",
+      "claim": "FAO/INFOODS Density v2.0 shows 1 mL \u2248 1 g holds within ~0.2-6% for watery/dairy drinks and wine",
+      "class": "food-composition-physics",
+      "pub_date": "2012-07"
+    },
+    {
+      "ref": "[42]",
+      "claim": "Logging frequency (2.4-2.7 quick check-ins/day) predicts outcomes better than time spent (which",
+      "class": "empirical-behavioral",
+      "pub_date": "2019-03"
+    },
+    {
+      "ref": "[46]",
+      "claim": "Logging friction (home recipes), negative nudges (guilt/streaks), and rigid all-or-nothing fram",
+      "class": "empirical-behavioral",
+      "pub_date": "2015-04"
+    },
+    {
+      "ref": "[49]",
+      "claim": "Calorie trackers strongly associate with and exacerbate disordered eating in vulnerable/clinica",
+      "class": "empirical-clinical-behavioral",
+      "pub_date": "2017-12"
+    },
+    {
+      "ref": "[54]",
+      "claim": "Rigid dietary control (all-or-nothing rules) predicts higher disinhibition, BMI, and binge eati",
+      "class": "empirical-behavioral",
+      "pub_date": "1999-07"
+    },
+    {
+      "ref": "[55]",
+      "claim": "Estimating an individual's true usual intake within +/-10% requires ~31 days for energy/macros ",
+      "class": "dietary-epidemiology",
+      "pub_date": "1987-09"
+    },
+    {
+      "ref": "[58]",
+      "claim": "Clinical mHealth trials filter incomplete days via a minimum floor (e.g. >=800 kcal/day) so par",
+      "class": "dietary-epidemiology",
+      "pub_date": "2019-02"
+    },
+    {
+      "ref": "[59]",
+      "claim": "JACC review argues SFA-rich whole-food matrices (fermented dairy, dark chocolate) do not carry ",
+      "class": "empirical-clinical",
+      "pub_date": "2020-08"
+    },
+    {
+      "ref": "[60]",
+      "claim": "PURE cohort (spot urine, n=82,544) links Na to CVD only >5 g/d while K protects everywhere, dis",
+      "class": "empirical-clinical",
+      "pub_date": "2018-08"
+    },
+    {
+      "ref": "[61]",
+      "claim": "12-month RCT (n=139) finds early time-restricted eating (8am-4pm) adds no significant weight or",
+      "class": "empirical-clinical",
+      "pub_date": "2022-04"
+    }
+  ]
+}

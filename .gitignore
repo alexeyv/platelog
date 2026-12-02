@@ -13,3 +13,11 @@ dist/
 build/
 .vscode/
 .idea/
+
+
+# BMad skills
+.agents/skills/bmad*
+.agents/skills/bmod-*
+.claude/skills/bmad*
+.claude/skills/bmod-*
+skills-lock.json

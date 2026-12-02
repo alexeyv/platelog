@@ -15,9 +15,14 @@ build/
 .idea/
 
 
-# BMad skills
+# BMad
 .agents/skills/bmad*
 .agents/skills/bmod-*
 .claude/skills/bmad*
 .claude/skills/bmod-*
 skills-lock.json
+/_bmad/*
+!/_bmad/config.toml
+!/_bmad/custom/
+/_bmad/custom/.gitignore
+/_bmad/custom/*.user.toml

@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Automatically prepare newly created git worktrees (git worktree add / Orca).
+set -euo pipefail
+
+prev_head="${1:-}"
+new_head="${2:-}"
+branch_flag="${3:-0}"
+
+# Skip file checkouts.
+[[ "$branch_flag" == "1" ]] || exit 0
+
+marker="$(git rev-parse --git-path worktree-setup-done)"
+is_new_worktree=0
+if [[ "$prev_head" =~ ^0{40,}$ ]]; then
+  is_new_worktree=1
+elif [[ "$prev_head" == "$new_head" && ! -f "$marker" ]]; then
+  is_new_worktree=1
+fi
+
+[[ "$is_new_worktree" == "1" ]] || exit 0
+
+toplevel="$(git rev-parse --show-toplevel)"
+script="$toplevel/scripts/setup-worktree.sh"
+[[ -x "$script" ]] || exit 0
+
+"$script" "$toplevel"
